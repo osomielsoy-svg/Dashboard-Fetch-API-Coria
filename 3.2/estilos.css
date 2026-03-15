@@ -1,0 +1,10 @@
+body { font-family: sans-serif; background-color: #f9f9f9; padding: 20px; }
+header { margin-bottom: 20px; }
+#controles { margin-bottom: 20px; display: flex; gap: 10px; }
+input, button { padding: 8px 12px; }
+#contenedor-usuarios { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; }
+.tarjeta-usuario { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.estado-info { color: blue; }
+.estado-ok { color: green; }
+.estado-error { color: red; }
+.posts-container { margin-top: 10px; font-size: 0.9em; color: #555; background: #eee; padding: 10px; border-radius: 5px;}

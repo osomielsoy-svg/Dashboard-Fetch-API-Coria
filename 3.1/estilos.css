@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #81d1ff;
+  max-width: 500px;
+  margin: 2rem auto;
+  text-align: center;
+}
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #2aff42;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.completada {
+  text-decoration: line-through;
+  color: gray;
+}
+.btn-eliminar {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
